@@ -1,0 +1,11 @@
+# Import the default setup of EXT:fluid_styled_content
+@import 'EXT:fluid_styled_content/Configuration/TypoScript/setup.typoscript'
+
+# Import the default CSS of EXT:fluid_styled_content
+@import 'EXT:fluid_styled_content/Configuration/TypoScript/Styling/setup.typoscript'
+
+# Import kitodo-presentation typoscript
+@import 'EXT:dlf/Configuration/TypoScript/setup.typoscript'
+
+# Import typoscript files sorted by filename
+@import 'EXT:presentation_package/Configuration/TypoScript/Library/*.typoscript'

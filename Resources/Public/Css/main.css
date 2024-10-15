@@ -1,21 +1,21 @@
 
-.tx-dlf-listview-list ol {
+.tx-dlf-abstracts ol {
     display: none;
 }
 
-.tx-dlf-listview-list li .show-volumes a.show-volumes-expand {
+.tx-dlf-abstracts li .show-volumes a.show-volumes-expand {
     background: url(../Images/icon-arrow-down.svg) no-repeat left center #999;
 }
 
-.tx-dlf-listview-list li .show-volumes a.show-volumes-expand:hover {
+.tx-dlf-abstracts li .show-volumes a.show-volumes-expand:hover {
     background: url(../Images/icon-arrow-down.svg) no-repeat left center #005182;
 }
 
-.tx-dlf-listview-list li .show-volumes a.show-volumes-expand.down {
+.tx-dlf-abstracts li .show-volumes a.show-volumes-expand.down {
     background: url(../Images/icon-arrow-up.svg) no-repeat left center #0071bc;
 }
 
-.tx-dlf-listview-list li .show-volumes a.show-volumes-expand.down:hover {
+.tx-dlf-abstracts li .show-volumes a.show-volumes-expand.down:hover {
     background: url(../Images/icon-arrow-up.svg) no-repeat left center #005182;
 }
 
@@ -80,7 +80,7 @@ li.tx-dlf-navigation-pageselect label {
 }
 
 .tx-dlf-listview img {
-    display: none;
+    display: block;
 }
 
 .show-volumes {
@@ -279,6 +279,10 @@ div#tx-dlf-fulltextselection {
 #tx-dlf-search-suggest ul li div {
     border-bottom: 1px solid #acacac;
 
+}
+
+#tx-dlf-map {
+    height: 1000px;
 }
 
 #ov_map {

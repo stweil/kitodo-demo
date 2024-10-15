@@ -29,13 +29,13 @@ page.10 {
 	#layoutRootPath = {$resDir}/Resources/Private/Layouts
 
 	layoutRootPaths {
-		10 = {$resDir}/Resources/Private/Layouts
+		0 = {$resDir}/Resources/Private/Layouts
 	}
 	partialRootPaths {
-		10 = {$resDir}/Resources/Private/Partials
+		0 = {$resDir}/Resources/Private/Partials
 	}
 	templateRootPaths {
-		10 = {$resDir}/Resources/Private/Templates
+		0 = {$resDir}/Resources/Private/Templates
 	}
 
 	variables {
@@ -97,8 +97,6 @@ page.10 {
 			required = 1
 		}
 	}
-
-	#file = {$resDir}/Resources/Private/Templates/DefaultTemplate.html
 }
 
 page.10.file.stdWrap.cObject = CASE

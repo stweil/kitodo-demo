@@ -1,0 +1,27 @@
+config {
+
+	# add debug information to TypoScript code
+	debug = 1
+
+	# show stacktrace when errors
+	contentObjectExceptionHandler = 0
+
+	# sets the template for page rendering
+	pageRendererTemplateFile = {$resDir}/Resources/Private/Templates/PageRenderer.html
+
+	# the string that is prepended to all relative links that TYPO3 generates
+	absRefPrefix = /
+
+	# tx_realurl_enable = 1
+
+	disablePrefixComment = 1
+
+	spamProtectEmailAddresses = 1
+	spamProtectEmailAddresses_atSubst = (at)
+
+	compressCss = 1
+	concatenateCss = 0
+
+	compressJs = 1
+	concatenateJs = 0	
+}

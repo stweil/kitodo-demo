@@ -1,26 +1,21 @@
 <?php
 
-$EM_CONF[$_EXTKEY] = array(
-	'title' => 'Kitodo Presentation Package',
+$EM_CONF[$_EXTKEY] = [
+	'title' => 'Kitodo.Presentation Demo Theme',
 	'description' => '',
 	'category' => 'distribution',
 	'author' => 'Christopher Timm',
 	'author_email' => 'timm@effective-webwork.de',
 	'state' => 'stable',
-	'internal' => '',
 	'uploadfolder' => '0',
 	'createDirs' => '',
-	'clearCacheOnLoad' => 0,
+	'clearCacheOnLoad' => false,
 	'version' => '7.6.2',
-	'constraints' => array(
-		'depends' => array(
-			'typo3' => '7.6.2-8.9.99',
-			'fluid_styled_content' => '',
-		),
-		'conflicts' => array(
-			'css_styled_content' => '',
-		),
-		'suggests' => array(
-		),
-	),
-);
+	'constraints' => [
+		'depends' => [
+			'typo3' => '10.4.0-12.4.99',
+		],
+		'conflicts' => [],
+		'suggests' => [],
+	],
+];

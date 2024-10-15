@@ -319,7 +319,7 @@ collection-list
 tx-dlf-search-query
 ----------------------------------------------------------------------*/
 
-.tx-dlf-search {
+div.frame:has(> .tx-dlf-search-form) {
     background-color: #f3f3f3;
     padding: 30px;
     border-radius: 3px;
@@ -327,6 +327,7 @@ tx-dlf-search-query
     -moz-box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
     box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
     margin: 15px 15px 0 15px;
+    text-align: center;
 }
 
 .tx-dlf-search-form {
@@ -335,7 +336,7 @@ tx-dlf-search-query
 }
 
 #tx-dlf-search-suggest {
-    display: inline-block;
+    display: none;
 }
 
 #tx-dlf-search-query {
@@ -477,24 +478,28 @@ listview
     text-align: right;
 }
 
-ol.tx-dlf-listview-list {
+ol.tx-dlf-abstracts {
     list-style-type: decimal;
     list-style-position: inside;
 }
 
-.tx-dlf-listview-list li {
+.tx-dlf-abstracts li {
     border-top: 1px solid #d8d8d8;
     padding: 15px;
     position: relative;
 }
 
-.tx-dlf-listview-list li .add-to-cart {
+.tx-dlf-abstracts li > a {
+    display: flex;
+}
+
+.tx-dlf-abstracts li .add-to-cart {
     position: absolute;
     top: 15px;
     right: 30px;
 }
 
-.tx-dlf-listview-list li .add-to-cart a {
+.tx-dlf-abstracts li .add-to-cart a {
     display: inline-block;
     background: url(../Images/icon-labelstar.svg) no-repeat left center #0071bc;
     color: #fff;
@@ -504,17 +509,17 @@ ol.tx-dlf-listview-list {
     font-weight: 800;
 }
 
-.tx-dlf-listview-list li .add-to-cart a:hover {
+.tx-dlf-abstracts li .add-to-cart a:hover {
     background: url(../Images/icon-labelstar.svg) no-repeat left center #005182;
 }
 
-.tx-dlf-listview-list li .show-volumes {
+.tx-dlf-abstracts li .show-volumes {
     position: absolute;
     top: 56px;
     right: 30px;
 }
 
-.tx-dlf-listview-list li .show-volumes a {
+.tx-dlf-abstracts li .show-volumes a {
     display: inline-block;
     color: #fff;
     border-radius: 3px;
@@ -523,23 +528,23 @@ ol.tx-dlf-listview-list {
     font-weight: 400;
 }
 
-/*.tx-dlf-listview-list li .show-volumes a.show-volumes-expand {*/
+/*.tx-dlf-abstracts li .show-volumes a.show-volumes-expand {*/
     /*background: url(../Images/icon-arrow-up.svg) no-repeat left center #999;*/
 /*}*/
 
-/*.tx-dlf-listview-list li .show-volumes a.show-volumes-expand:hover {*/
+/*.tx-dlf-abstracts li .show-volumes a.show-volumes-expand:hover {*/
     /*background: url(../Images/icon-arrow-up.svg) no-repeat left center #005182;*/
 /*}*/
 
-/*.tx-dlf-listview-list li .show-volumes a.show-volumes-minimize {*/
+/*.tx-dlf-abstracts li .show-volumes a.show-volumes-minimize {*/
     /*background: url(../Images/icon-arrow-down.svg) no-repeat left center #0071bc;*/
 /*}*/
 
-/*.tx-dlf-listview-list li .show-volumes a.show-volumes-minimize:hover {*/
+/*.tx-dlf-abstracts li .show-volumes a.show-volumes-minimize:hover {*/
     /*background: url(../Images/icon-arrow-down.svg) no-repeat left center #005182;*/
 /*}*/
 
-.tx-dlf-listview-list dl {
+.tx-dlf-abstracts dl {
     padding: 0 30px;
     margin-top: -20px;
     width: 60%;
@@ -560,7 +565,7 @@ dt.tx-dlf-metadata-place,
 dt.tx-dlf-metadata-type,
 dt.tx-dlf-metadata-year,
 dt.tx-dlf-metadata-author,
-.tx-dlf-listview-list li ol li dt {
+.tx-dlf-abstracts li ol li dt {
     float: left;
     padding-right: 15px;
 }
@@ -569,51 +574,51 @@ dd.tx-dlf-metadata-place,
 dd.tx-dlf-metadata-type,
 dd.tx-dlf-metadata-year,
 dd.tx-dlf-metadata-author,
-.tx-dlf-listview-list li ol li dd {
+.tx-dlf-abstracts li ol li dd {
     font-weight: 800;
 }
 
-.tx-dlf-listview-list .tx-dlf-listview-thumbnail {
+.tx-dlf-abstracts .tx-dlf-listview-thumbnail {
     display: block;
 }
 
-.tx-dlf-listview-list .tx-dlf-listview-thumbnail img {
+.tx-dlf-abstracts .tx-dlf-listview-thumbnail img {
     width: 60px;
     height: auto;
     margin: -15px 0 30px 30px;
 }
 
-.tx-dlf-listview-list li ol {
+.tx-dlf-abstracts li ol {
     list-style-type: lower-latin;
     list-style-position: inside;
     margin-top: 15px;
     background-color: #f2fbff;
 }
 
-.tx-dlf-listview-list li ol li {
+.tx-dlf-abstracts li ol li {
     border-top: 1px solid #d8d8d8;
     display: table;
     width: 100%;
     padding: 0;
 }
 
-.tx-dlf-listview-list li ol li dl {
+.tx-dlf-abstracts li ol li dl {
     padding: 15px 0;
     display: table-cell;
     vertical-align: top;
 }
 
-.tx-dlf-listview-list li ol li dd.tx-dlf-metadata-title {
+.tx-dlf-abstracts li ol li dd.tx-dlf-metadata-title {
     font-size: 16px;
 }
 
-.tx-dlf-listview-list li ol li .tx-dlf-listview-thumbnail {
+.tx-dlf-abstracts li ol li .tx-dlf-listview-thumbnail {
     display: table-cell;
     vertical-align: top;
     width: 10%;
 }
 
-.tx-dlf-listview-list li ol li .add-to-cart {
+.tx-dlf-abstracts li ol li .add-to-cart {
     position: relative;
     top: 0;
     right: 0;
@@ -624,7 +629,7 @@ dd.tx-dlf-metadata-author,
     vertical-align: top;
 }
 
-.tx-dlf-listview-list li ol li .add-to-cart a {
+.tx-dlf-abstracts li ol li .add-to-cart a {
     display: inline-block;
     background: url(../Images/icon-labelstar.svg) no-repeat left center #66acd8;
     color: #fff;
@@ -634,18 +639,18 @@ dd.tx-dlf-metadata-author,
     font-weight: 800;
 }
 
-.tx-dlf-listview-list li ol li .add-to-cart a:hover {
+.tx-dlf-abstracts li ol li .add-to-cart a:hover {
     background: url(../Images/icon-labelstar.svg) no-repeat left center #005182;
 }
 
-.tx-dlf-listview-list li ol li .tx-dlf-listview-thumbnail img {
+.tx-dlf-abstracts li ol li .tx-dlf-listview-thumbnail img {
     width: 60px;
     height: auto;
     padding: 15px;
     margin: 0;
 }
 
-.tx-dlf-search-facets {
+.tx-dlf-search-facets:has(ul) {
     background-color: #fff;
     border-radius: 3px;
     webkit-box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
@@ -660,6 +665,10 @@ dd.tx-dlf-metadata-author,
 .tx-dlf-search-facets h2 {
     padding: 30px 30px 0 30px;
     font-size: 20px;
+}
+
+.tx-dlf-search-facets ul li {
+    list-style: none;
 }
 
 /*----------------------------------------------------------------------
@@ -694,12 +703,16 @@ detail-view
     vertical-align: top;
 }
 
-.tx-dlf-navigation li {
+.detail-view-nav .frame > div {
     display: inline;
     list-style-type: none;
 }
 
-.tx-dlf-navigation li span {
+.detail-view-nav li.pages {
+    display: inline-block;
+}
+
+.detail-view-nav .frame > div span {
     border-radius: 3px;
     padding: 5px;
     line-height: 0;
@@ -709,11 +722,12 @@ detail-view
     display: inline-block;
 }
 
-.tx-dlf-navigation li a,
+.detail-view-nav .frame > div a,
 .tx-dlf-pageview div a {
     border-radius: 3px;
     padding: 5px;
-    line-height: 0;
+    line-height: 2em;
+    vertical-align: middle;
     font-size: 16px;
     color: #ccc;
     background: #0071bc;
@@ -721,11 +735,11 @@ detail-view
     cursor: pointer;
 }
 
-.tx-dlf-navigation li a:hover {
+.detail-view-nav .frame > div a:hover {
     background: #005182;
 }
 
-.tx-dlf-navigation li img {
+.detail-view-nav .frame > div img {
     width: 30px;
     height: auto;
 }
@@ -750,7 +764,7 @@ detail-view
     z-index: 3;
 }
 
-.detail-view-itemdetails {
+.detail-view-itemdetails, .detail-view-itemoptions > div {
     display: table-cell;
     vertical-align: top;
     width: 50%;
@@ -965,8 +979,8 @@ detail-view
 calendar + listview
 ----------------------------------------------------------------------*/
 
-.tx-dlf-newspaper-calendar .meta-header,
-.tx-dlf-newspaper-years .meta-header {
+.tx-dlf-calendar .meta-header,
+.tx-dlf-calendar-years .meta-header {
     background-color: #fff;
     border-radius: 3px;
     webkit-box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
@@ -995,31 +1009,31 @@ calendar + listview
     box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
 }
 
-table.month {
+div.month {
     width: 100%;
     border-spacing: 0;
 }
 
-table.month caption {
+div.month caption {
     border-bottom: 3px solid #999;
     padding-bottom: 15px;
 }
 
-table.month tr:first-child {
+div.month tr:first-child {
     background: #d8d8d8;
     width: 100%;
 }
 
-table.month th {
+div.month th {
     padding: 5px 0;
 }
 
-table.month td {
+div.month td {
     padding: 2px;
     color: #999;
 }
 
-table.month h4 {
+div.month h4 {
     background: #F2FBFF;
     border: 1px solid #F2FBFF;
     border-radius: 3px;
@@ -1032,7 +1046,7 @@ table.month h4 {
     transition: all 0.3s ease-in-out;
 }
 
-table.month h4:hover {
+div.month h4:hover {
     background: #005182;
     color: #fff;
     border: 1px solid #005182;
@@ -1044,9 +1058,9 @@ table.month h4:hover {
     vertical-align: middle;
 }
 
-.tx-dlf-newspaper-calendar .meta-header .year,
-.tx-dlf-newspaper-calendar .meta-header .meta-hint-year,
-.tx-dlf-newspaper-years .meta-hint-year {
+.tx-dlf-calendar .meta-header .year,
+.tx-dlf-calendar .meta-header .meta-hint-year,
+.tx-dlf-calendar-years .meta-hint-year {
     padding-top: 5px;
     color: #999;
 }
@@ -1075,7 +1089,7 @@ table.month h4:hover {
     background: #005182;
 }
 
-.tx-dlf-newspaper-calendar .list-view {
+.tx-dlf-calendar .list-view {
     margin: 15px 15px 0 15px;
     background-color: #fff;
     padding: 15px 30px;
@@ -1085,24 +1099,24 @@ table.month h4:hover {
     box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
 }
 
-.tx-dlf-newspaper-calendar .list-view li {
+.tx-dlf-calendar .list-view li {
     border-top: 1px solid #d8d8d8;
     padding: 15px 0;
     list-style-type: none;
 }
 
-.tx-dlf-newspaper-calendar .list-view li:first-child {
+.tx-dlf-calendar .list-view li:first-child {
     border-top: 0;
 }
 
-.tx-dlf-newspaper-calendar .list-view a {
+.tx-dlf-calendar .list-view a {
     font-weight: 800;
     font-size: 20px;
     padding-bottom: 5px;
     display: block;
 }
 
-.tx-dlf-newspaper-years .year-view ul {
+.tx-dlf-calendar-years .year-view ul {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-gap: 15px;
@@ -1110,7 +1124,7 @@ table.month h4:hover {
     padding: 15px 15px 0 15px;
 }
 
-.tx-dlf-newspaper-years .year-view li {
+.tx-dlf-calendar-years .year-view li {
     display: inline-block;
     list-style-type: none;
     background-color: #fff;
@@ -1123,7 +1137,7 @@ table.month h4:hover {
     box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
 }
 
-.tx-dlf-newspaper-years .year-view li a {
+.tx-dlf-calendar-years .year-view li a {
     font-weight: 800;
     font-size: 20px;
     padding-bottom: 5px;
@@ -1134,7 +1148,7 @@ table.month h4:hover {
 basket
 ----------------------------------------------------------------------*/
 
-.tx-dlf-basket {
+div.frame:has(.tx-dlf-basket-list) {
     background-color: #fff;
     border-radius: 3px;
     webkit-box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.2);
@@ -1255,7 +1269,7 @@ max 1600px
 
     .tx-dlf-collection-list,
     .calendar-items,
-    .tx-dlf-newspaper-years .year-view ul {
+    .tx-dlf-calendar-years .year-view ul {
         grid-template-columns: 1fr 1fr 1fr;
     }
 
@@ -1287,7 +1301,7 @@ max 1024px
 
     .tx-dlf-collection-list,
     .calendar-items,
-    .tx-dlf-newspaper-years .year-view ul {
+    .tx-dlf-calendar-years .year-view ul {
         grid-template-columns: 1fr 1fr;
     }
 
@@ -1466,7 +1480,7 @@ max 700px
 
     .tx-dlf-collection-list,
     .calendar-items,
-    .tx-dlf-newspaper-years .year-view ul {
+    .tx-dlf-calendar-years .year-view ul {
         grid-template-columns: 1fr;
     }
 
@@ -1536,41 +1550,41 @@ max 700px
         text-align: center;
     }
 
-    .tx-dlf-listview-list dl {
+    .tx-dlf-abstracts dl {
         width: 80%;
     }
 
-    .tx-dlf-listview-list li .add-to-cart {
+    .tx-dlf-abstracts li .add-to-cart {
         position: relative;
         margin-top: 15px;
         top: 0;
         left: 0;
     }
 
-    .tx-dlf-listview-list li .show-volumes {
+    .tx-dlf-abstracts li .show-volumes {
         position: relative;
         margin-top: 5px;
         top: 0;
         left: 0;
     }
 
-    .tx-dlf-listview-list li ol li {
+    .tx-dlf-abstracts li ol li {
         display: block;
         width: 100%;
     }
 
-    .tx-dlf-listview-list li ol li .tx-dlf-listview-thumbnail {
+    .tx-dlf-abstracts li ol li .tx-dlf-listview-thumbnail {
         display: block;
         width: auto;
     }
 
-    .tx-dlf-listview-list li ol li dl {
+    .tx-dlf-abstracts li ol li dl {
         padding: 15px;
         display: block;
         vertical-align: top;
     }
 
-    .tx-dlf-listview-list li ol li .add-to-cart {
+    .tx-dlf-abstracts li ol li .add-to-cart {
         left: 0;
         padding: 0 15px 15px 15px;
         margin: 0;
@@ -1584,7 +1598,7 @@ max 700px
     dt.tx-dlf-metadata-type,
     dt.tx-dlf-metadata-year,
     dt.tx-dlf-metadata-author,
-    .tx-dlf-listview-list li ol li dt {
+    .tx-dlf-abstracts li ol li dt {
         float: none;
         padding-right: 0;
     }
@@ -1637,8 +1651,8 @@ max 700px
         width: 25px;
     }
 
-    .tx-dlf-newspaper-calendar .meta-header,
-    .tx-dlf-newspaper-years .meta-header {
+    .tx-dlf-calendar .meta-header,
+    .tx-dlf-calendar-years .meta-header {
         display: block;
     }
 
@@ -1658,17 +1672,17 @@ max 700px
         padding: 15px;
     }
 
-    .tx-dlf-newspaper-calendar .list-view {
+    .tx-dlf-calendar .list-view {
         padding: 15px;
     }
 
-    .tx-dlf-newspaper-calendar .list-view li {
+    .tx-dlf-calendar .list-view li {
         padding: 5px 0;
     }
 
-    .tx-dlf-newspaper-calendar .meta-header .year,
-    .tx-dlf-newspaper-calendar .meta-header .meta-hint-year,
-    .tx-dlf-newspaper-years .meta-hint-year {
+    .tx-dlf-calendar .meta-header .year,
+    .tx-dlf-calendar .meta-header .meta-hint-year,
+    .tx-dlf-calendar-years .meta-hint-year {
         padding-bottom: 15px;
     }
 
