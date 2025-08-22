@@ -62,7 +62,7 @@ mod.web_layout.BackendLayouts {
                     1 {
                         columns {
                             1 {
-                                name = Titel
+                                name = Title
                                 colspan = 1
                                 colPos = 8
                             }
